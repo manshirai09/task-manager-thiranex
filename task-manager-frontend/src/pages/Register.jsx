@@ -21,6 +21,7 @@ const registerUser=async(e)=>{
 e.preventDefault();
 
 
+
 try{
 
 await axios.post(
@@ -49,20 +50,6 @@ error.response?.data?.message ||
 }
 
 }
-
-<div className="auth-page">
-
-<Pattern/>
-
-<div className="auth-content">
-
-<AuthCard>
-...
-</AuthCard>
-
-</div>
-
-</div>
 
 return(
 

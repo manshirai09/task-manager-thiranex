@@ -1,17 +1,279 @@
-echo build/ >> .gitignore
-# React + Vite
+# Task Manager Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack **Task Manager Application** built using the **MERN Stack (MongoDB, Express.js, React.js, Node.js)**.
 
-Currently, two official plugins are available:
+This application allows users to register, login, and manage their daily tasks securely.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User Authentication (Register/Login)
+- JWT based secure authentication
+- Password encryption using bcrypt
+- Create new tasks
+- View all tasks
+- Update tasks
+- Delete tasks
+- Mark tasks as completed
+- Protected routes
+- Responsive UI
+- REST API integration
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Screenshots
+
+### Login Page
+
+![Login Page](./screenshots/login.png)
+
+### Register Page
+
+![Register Page](./screenshots/register.png)
+
+### Dashboard
+
+![Dashboard](./screenshots/dashboard.png)
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+
+- React.js
+- Vite
+- React Router DOM
+- Axios
+- CSS
+
+## Backend
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- bcrypt.js
+
+## Tools
+
+- Git
+- GitHub
+- VS Code
+- Postman
+
+---
+
+# 📁 Project Structure
+
+```
+task-manager
+│
+├── task-manager-frontend
+│   ├── src
+│   │   ├── components
+│   │   ├── pages
+│   │   ├── services
+│   │   └── App.jsx
+│   │
+│   └── package.json
+│
+├── task-manager-backend
+│   ├── controllers
+│   ├── models
+│   ├── routes
+│   ├── middleware
+│   ├── server.js
+│   └── package.json
+│
+├── screenshots
+│   ├── login.png
+│   ├── register.png
+│   └── dashboard.png
+│
+└── README.md
+```
+
+---
+
+# ⚙️ Installation & Setup
+
+## Clone Repository
+
+```bash
+git clone <your-github-repository-url>
+```
+
+Go inside project folder:
+
+```bash
+cd task-manager
+```
+
+---
+
+# Backend Setup
+
+Open terminal:
+
+```bash
+cd task-manager-backend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create `.env` file:
+
+```env
+PORT=5000
+
+MONGO_URI=your_mongodb_connection_string
+
+JWT_SECRET=your_secret_key
+```
+
+Run backend:
+
+```bash
+npm run dev
+```
+
+Backend runs on:
+
+```
+http://localhost:5000
+```
+
+---
+
+# Frontend Setup
+
+Open another terminal:
+
+```bash
+cd task-manager-frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create `.env` file:
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+Run frontend:
+
+```bash
+npm run dev
+```
+
+Frontend runs on:
+
+```
+http://localhost:5173
+```
+
+---
+
+# 🔐 Authentication Flow
+
+1. User registers an account
+2. Password is encrypted using bcrypt
+3. User logs in
+4. Backend generates JWT token
+5. Token is used for protected task operations
+
+---
+
+# 📌 API Endpoints
+
+## Authentication
+
+### Register User
+
+```
+POST /api/auth/register
+```
+
+### Login User
+
+```
+POST /api/auth/login
+```
+
+---
+
+## Tasks
+
+### Get Tasks
+
+```
+GET /api/tasks
+```
+
+### Create Task
+
+```
+POST /api/tasks
+```
+
+### Update Task
+
+```
+PUT /api/tasks/:id
+```
+
+### Delete Task
+
+```
+DELETE /api/tasks/:id
+```
+
+---
+
+# 🔒 Environment Variables
+
+The following files are ignored:
+
+```
+.env
+node_modules
+```
+
+Sensitive information is not uploaded to GitHub.
+
+---
+
+# 🚀 Future Improvements
+
+- Add task priority
+- Add due dates
+- Add reminders
+- Add dark mode
+- Deploy application
+- Add email verification
+
+---
+
+# 👩‍💻 Author
+
+**Manshi Rai**
+
+MERN Stack Developer
+
+---
+
+# 📄 License
+
+This project is created for learning and internship purposes.
